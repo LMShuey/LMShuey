@@ -18,4 +18,6 @@ Resume & full career details: Available on my [LinkedIn profile](https://www.lin
 
 Open to remote opportunities in insurtech, AI safety/red teaming, fraud detection augmentation, and related areas. Open to travel for training.
 
+Note: Issues, Discussions, and PRs are disabled on this repo for security. For questions, use LinkedIn or email.
+
 Last updated: February 2026
